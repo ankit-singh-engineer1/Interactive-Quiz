@@ -1,6 +1,6 @@
 # Interactive Quiz
 
-You can start the _Quiz_ by clicking [Here](https://asnr1010.github.io/HTML-Quiz/) !! 
+You can start the _Quiz_ by clicking [Here](https://ankit-singh-engineer1.github.io/Interactive-Quiz/)!! 
 
 After that click on ***'Welcome to computer quiz'***  to start.
 
